@@ -7,7 +7,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_scene: 0.24.3
+  flutter_scene: 0.24.6
   hooks: ^2.2.0
   audioplayers: ^6.5.0
   qr: ^4.0.1
